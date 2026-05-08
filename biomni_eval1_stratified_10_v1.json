@@ -1,0 +1,147 @@
+{
+  "manifest_id": "biomni_eval1_pilot_tasks_v1",
+  "description": "Auto-generated Biomni-Eval1 pilot manifest for baseline/teacher/distilled-Qwen score comparison.",
+  "source_parquet": "data/biomni_eval1_dataset.parquet",
+  "tasks": [
+    {
+      "task_id": "biomni_eval1_crispr_delivery_7",
+      "benchmark": "biomni_eval1",
+      "task_family": "biomni_eval1",
+      "task_name": "crispr_delivery",
+      "task_instance_id": 7,
+      "index": 0,
+      "split": "val",
+      "expected_openclaw_skills": [],
+      "distillation_use": [
+        "sft",
+        "retrieval"
+      ]
+    },
+    {
+      "task_id": "biomni_eval1_gwas_causal_gene_gwas_catalog_4",
+      "benchmark": "biomni_eval1",
+      "task_family": "biomni_eval1",
+      "task_name": "gwas_causal_gene_gwas_catalog",
+      "task_instance_id": 4,
+      "index": 0,
+      "split": "val",
+      "expected_openclaw_skills": [],
+      "distillation_use": [
+        "sft",
+        "retrieval"
+      ]
+    },
+    {
+      "task_id": "biomni_eval1_gwas_causal_gene_opentargets_4",
+      "benchmark": "biomni_eval1",
+      "task_family": "biomni_eval1",
+      "task_name": "gwas_causal_gene_opentargets",
+      "task_instance_id": 4,
+      "index": 0,
+      "split": "val",
+      "expected_openclaw_skills": [],
+      "distillation_use": [
+        "sft",
+        "retrieval"
+      ]
+    },
+    {
+      "task_id": "biomni_eval1_gwas_causal_gene_pharmaprojects_26",
+      "benchmark": "biomni_eval1",
+      "task_family": "biomni_eval1",
+      "task_name": "gwas_causal_gene_pharmaprojects",
+      "task_instance_id": 26,
+      "index": 0,
+      "split": "val",
+      "expected_openclaw_skills": [],
+      "distillation_use": [
+        "sft",
+        "retrieval"
+      ]
+    },
+    {
+      "task_id": "biomni_eval1_gwas_variant_prioritization_1",
+      "benchmark": "biomni_eval1",
+      "task_family": "biomni_eval1",
+      "task_name": "gwas_variant_prioritization",
+      "task_instance_id": 1,
+      "index": 0,
+      "split": "val",
+      "expected_openclaw_skills": [],
+      "distillation_use": [
+        "sft",
+        "retrieval"
+      ]
+    },
+    {
+      "task_id": "biomni_eval1_lab_bench_dbqa_1",
+      "benchmark": "biomni_eval1",
+      "task_family": "biomni_eval1",
+      "task_name": "lab_bench_dbqa",
+      "task_instance_id": 1,
+      "index": 0,
+      "split": "val",
+      "expected_openclaw_skills": [],
+      "distillation_use": [
+        "sft",
+        "retrieval"
+      ]
+    },
+    {
+      "task_id": "biomni_eval1_lab_bench_seqqa_14",
+      "benchmark": "biomni_eval1",
+      "task_family": "biomni_eval1",
+      "task_name": "lab_bench_seqqa",
+      "task_instance_id": 14,
+      "index": 0,
+      "split": "val",
+      "expected_openclaw_skills": [],
+      "distillation_use": [
+        "sft",
+        "retrieval"
+      ]
+    },
+    {
+      "task_id": "biomni_eval1_patient_gene_detection_1",
+      "benchmark": "biomni_eval1",
+      "task_family": "biomni_eval1",
+      "task_name": "patient_gene_detection",
+      "task_instance_id": 1,
+      "index": 0,
+      "split": "val",
+      "expected_openclaw_skills": [],
+      "distillation_use": [
+        "sft",
+        "retrieval"
+      ]
+    },
+    {
+      "task_id": "biomni_eval1_rare_disease_diagnosis_1",
+      "benchmark": "biomni_eval1",
+      "task_family": "biomni_eval1",
+      "task_name": "rare_disease_diagnosis",
+      "task_instance_id": 1,
+      "index": 0,
+      "split": "val",
+      "expected_openclaw_skills": [],
+      "distillation_use": [
+        "sft",
+        "retrieval"
+      ]
+    },
+    {
+      "task_id": "biomni_eval1_screen_gene_retrieval_1",
+      "benchmark": "biomni_eval1",
+      "task_family": "biomni_eval1",
+      "task_name": "screen_gene_retrieval",
+      "task_instance_id": 1,
+      "index": 0,
+      "split": "val",
+      "expected_openclaw_skills": [],
+      "distillation_use": [
+        "sft",
+        "retrieval"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+# Secrets
+.env
+*.env
+*token*
+*api_key*
+*apikey*
+*secret*
+*.key
+
+# Model weights and checkpoints
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+models/
+checkpoints/
+checkpoint-*/
+
+# Large outputs and training logs
+outputs/
+wandb/
+runs/
+logs/
+*.log
+trainer_state.json
+optimizer*
+
+# Python/cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+

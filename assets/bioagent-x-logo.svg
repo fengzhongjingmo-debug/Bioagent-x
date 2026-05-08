@@ -1,0 +1,34 @@
+<svg width="500" height="111" viewBox="0 0 500 111" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="wordmark" x1="120" y1="18" x2="489" y2="86" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B6DAF"/>
+      <stop offset="0.45" stop-color="#0E9FE3"/>
+      <stop offset="1" stop-color="#8DDCF2"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="18" y1="17" x2="101" y2="93" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B6DAF"/>
+      <stop offset="1" stop-color="#7BD9F1"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="111" fill="transparent"/>
+  <g stroke="url(#mark)" stroke-width="3.2" stroke-linecap="round" opacity="0.95">
+    <ellipse cx="55" cy="55" rx="42" ry="17" transform="rotate(-22 55 55)"/>
+    <ellipse cx="55" cy="55" rx="42" ry="17" transform="rotate(24 55 55)"/>
+    <ellipse cx="55" cy="55" rx="42" ry="17" transform="rotate(68 55 55)"/>
+    <path d="M27 83C14 64 18 37 36 22"/>
+    <path d="M84 22c17 15 21 43 9 62"/>
+  </g>
+  <g fill="#0D86C8">
+    <circle cx="55" cy="55" r="7"/>
+    <circle cx="30" cy="35" r="4.5"/>
+    <circle cx="74" cy="25" r="4"/>
+    <circle cx="90" cy="67" r="4.5"/>
+    <circle cx="39" cy="83" r="4"/>
+    <circle cx="65" cy="41" r="3.5"/>
+    <circle cx="44" cy="51" r="3.5"/>
+    <circle cx="67" cy="66" r="3.5"/>
+  </g>
+  <text x="122" y="73" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="55" font-weight="800" letter-spacing="-1" fill="url(#wordmark)">
+    BioAgent-X
+  </text>
+</svg>

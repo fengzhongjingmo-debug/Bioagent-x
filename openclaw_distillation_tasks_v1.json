@@ -1,0 +1,96 @@
+{
+  "manifest_id": "openclaw_distillation_tasks_v1",
+  "description": "Pilot manifest for LabBench plus Biomni-Eval1 benchmark-oriented trajectory generation. These tasks are no-execute or benchmark-answer oriented; migrated OpenClaw skills are non-executable workflow/SOP guidance.",
+  "tasks": [
+    {
+      "task_id": "labbench_dbqa_braf_variant_evidence_pilot",
+      "benchmark": "labbench",
+      "task_family": "labbench",
+      "dataset": "DbQA",
+      "index": 0,
+      "expected_openclaw_skills": [],
+      "distillation_use": ["sft", "retrieval"]
+    },
+    {
+      "task_id": "labbench_dbqa_gene_database_selection_pilot",
+      "benchmark": "labbench",
+      "task_family": "labbench",
+      "dataset": "DbQA",
+      "index": 1,
+      "expected_openclaw_skills": [],
+      "distillation_use": ["sft", "retrieval"]
+    },
+    {
+      "task_id": "labbench_dbqa_article_evidence_pilot",
+      "benchmark": "labbench",
+      "task_family": "labbench",
+      "dataset": "DbQA",
+      "index": 2,
+      "expected_openclaw_skills": [],
+      "distillation_use": ["sft", "retrieval"]
+    },
+    {
+      "task_id": "labbench_seqqa_sequence_reasoning_pilot",
+      "benchmark": "labbench",
+      "task_family": "labbench",
+      "dataset": "SeqQA",
+      "index": 0,
+      "expected_openclaw_skills": [],
+      "distillation_use": ["sft", "retrieval"]
+    },
+    {
+      "task_id": "labbench_seqqa_assay_context_pilot",
+      "benchmark": "labbench",
+      "task_family": "labbench",
+      "dataset": "SeqQA",
+      "index": 1,
+      "expected_openclaw_skills": [],
+      "distillation_use": ["sft", "retrieval"]
+    },
+    {
+      "task_id": "biomni_eval1_lab_bench_first_val",
+      "benchmark": "biomni_eval1",
+      "task_family": "biomni_eval1",
+      "task_name": "lab_bench",
+      "task_instance_id": 0,
+      "expected_openclaw_skills": [],
+      "distillation_use": ["sft", "retrieval"]
+    },
+    {
+      "task_id": "biomni_eval1_hle_first_val",
+      "benchmark": "biomni_eval1",
+      "task_family": "biomni_eval1",
+      "task_name": "hle",
+      "task_instance_id": 0,
+      "expected_openclaw_skills": [],
+      "distillation_use": ["sft"]
+    },
+    {
+      "task_id": "biomni_eval1_gwas_variant_prioritization_first",
+      "benchmark": "biomni_eval1",
+      "task_family": "biomni_eval1",
+      "task_name": "gwas_variant_prioritization",
+      "task_instance_id": 0,
+      "expected_openclaw_skills": [],
+      "distillation_use": ["sft", "retrieval"]
+    },
+    {
+      "task_id": "openclaw_spatial_deconvolution_noexecute",
+      "benchmark": "custom",
+      "task_family": "biomni_eval1_style_openclaw",
+      "user_query": "A benchmark task asks for a concise no-execute plan for spatial transcriptomics cell-type deconvolution. Select the relevant Biomni resources and migrated OpenClaw workflow/SOP guidance. The final answer must separate selected resources, SOP steps, QC checks, troubleshooting, and the answer-only summary. Do not claim that any analysis was executed.",
+      "no_execute": true,
+      "expected_openclaw_skills": ["openclaw_bio_spatial_transcriptomics_spatial_deconvolution"],
+      "distillation_use": ["sft", "retrieval", "preference"]
+    },
+    {
+      "task_id": "openclaw_neoantigen_prediction_noexecute",
+      "benchmark": "custom",
+      "task_family": "biomni_eval1_style_openclaw",
+      "user_query": "A benchmark task asks how to design a neoantigen prediction workflow from tumor-normal variants and RNA evidence. Provide a no-execute benchmark-style answer that uses migrated OpenClaw workflow/SOP guidance, covers key resources, filtering, MHC binding prediction, QC, troubleshooting, and caveats. Do not fabricate execution results.",
+      "no_execute": true,
+      "expected_openclaw_skills": ["openclaw_bio_immunoinformatics_neoantigen_prediction"],
+      "distillation_use": ["sft", "retrieval", "preference"]
+    }
+  ]
+}
